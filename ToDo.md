@@ -32,3 +32,11 @@
 - [ ] Create listener
 - [ ] TLS wrapper
 - [ ] Enforce allow list ACL
+
+<br>
+
+---
+
+### Fancy Stuff for later:
+
+- [ ] [Blueprint Analytics](https://github.com/Tomansion/factorio_blueprint_analyser)
