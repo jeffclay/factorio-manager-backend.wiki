@@ -40,3 +40,5 @@
 ### Fancy Stuff for later:
 
 - [ ] [Blueprint Analytics](https://github.com/Tomansion/factorio_blueprint_analyser)
+- [ ] Blueprint viewing in web interface
+- [ ] Blueprint sharing in web interface
