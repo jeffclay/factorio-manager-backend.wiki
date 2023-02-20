@@ -1,0 +1,54 @@
+## The commands below were manually identified from /help. 
+
+Some don't might not be relevant to this project and will not be supported.
+
+---
+
+- [x] help 
+- [ ] whisper
+- [x] shout
+- [ ] reply
+- [ ] command
+- [ ] measured-command
+- [ ] silent-command
+- [ ] players
+- [ ] kick
+- [ ] ban
+- [ ] bans
+- [ ] unban
+- [ ] admins
+- [ ] promote
+- [ ] demote
+- [ ] color
+- [ ] evolution
+- [ ] screenshot
+- [ ] time
+- [ ] version
+- [ ] purge
+- [ ] clear
+- [ ] mute
+- [ ] unmute
+- [ ] mutes
+- [ ] ignore
+- [ ] unignore
+- [ ] ignores
+- [ ] config
+- [ ] toggle-heavy-mode
+- [ ] perf-avg-frames
+- [ ] open
+- [ ] alerts
+- [ ] mute-programmable-speaker
+- [ ] seed
+- [ ] whitelist
+- [ ] banlist
+- [ ] permissions
+- [ ] server-save
+- [ ] swap-players
+- [ ] delete-blueprint-library
+- [ ] toggle-action-logging
+- [ ] editor
+- [ ] admin
+- [ ] cheat
+- [ ] unlock-shortcut-bar
+- [ ] unlock-tips
+- [ ] reset-tips
