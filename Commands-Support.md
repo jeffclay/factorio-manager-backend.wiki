@@ -11,12 +11,12 @@ Some don't might not be relevant to this project and will not be supported.
 - [ ] command
 - [ ] measured-command
 - [ ] silent-command
-- [ ] players
+- [x] players
 - [ ] kick
 - [ ] ban
 - [ ] bans
 - [ ] unban
-- [ ] admins
+- [x] admins
 - [ ] promote
 - [ ] demote
 - [ ] color
