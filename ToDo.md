@@ -1,6 +1,6 @@
 #### MVP ToDo List: 
 
-- [ ] RCON
+- [X] RCON
 - [ ] TCP Socket
 - [ ] Factorio Binary updater
 - [ ] Settings management
@@ -20,18 +20,18 @@
 
 #### RCON Tasks:
 
-- [ ] Make a connection
-- [ ] Send broadcast message to in-game users.
-- [ ] Get user info
+- [X] Make a connection
+- [X] Send broadcast message to in-game users.
+- [X] Get user info
 
 <br>
 
 #### TCP Socket Tasks:
 
-- [ ] Determine port number
-- [ ] Create listener
+- [X] Determine port number
+- [X] Create listener
 - [ ] TLS wrapper
-- [ ] Enforce allow list ACL
+- [X] Enforce allow list ACL
 
 <br>
 
